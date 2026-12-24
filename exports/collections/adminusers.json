@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "6b2c9d8b3e155a4f00fb6e75",
+    "name": "F&M Admin",
+    "email": "admin@fnmassociates.com",
+    "passwordHash": "$2a$12$4qU4ApfHrKlGFW7uMBb92Ow8eDLvK0IN4oAZp6f2pn8eh776M3lRO",
+    "role": "superadmin",
+    "avatar": "",
+    "isActive": true,
+    "createdAt": "2026-12-24T04:20:27.061Z",
+    "updatedAt": "2026-12-24T05:10:31.407Z",
+    "__v": 0,
+    "lastLoginAt": "2026-12-24T05:10:31.401Z"
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "_id": "6b2ca047bf9c9d211ae60caa",
+    "slug": "technical-team-project-support",
+    "date": "18 Feb 2025",
+    "dateTime": "2025-02-18",
+    "type": "Company update",
+    "title": "Technical team expands project support across Bangladesh",
+    "summary": "Our engineering team is extending site visits and application guidance for contractors working on demanding concrete, waterproofing and flooring projects.",
+    "description": "F&M Associates is expanding the reach of its technical services team so more project teams can get practical support where work is happening. Our engineers and laboratory specialists are now scheduling more site visits across Bangladesh, helping contractors review substrate conditions, test application methods and select systems that fit the project timeline.",
+    "image": "team-site-visit",
+    "gallery": [
+      {
+        "image": "team-site-visit",
+        "caption": "Technical team reviewing an active project site",
+        "_id": "6b2ca047bf9c9d211ae60cab"
+      },
+      {
+        "image": "site-measurement",
+        "caption": "On-site measurements before product specification",
+        "_id": "6b2ca047bf9c9d211ae60cac"
+      },
+      {
+        "image": "technical-consultation",
+        "caption": "Application guidance with the project team",
+        "_id": "6b2ca047bf9c9d211ae60cad"
+      },
+      {
+        "image": "lab-sample-review",
+        "caption": "Laboratory review supporting the site recommendation",
+        "_id": "6b2ca047bf9c9d211ae60cae"
+      }
+    ],
+    "published": true,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.172Z",
+    "updatedAt": "2026-12-24T04:32:07.172Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60caf",
+    "slug": "bangladesh-build-expo",
+    "date": "06 Jan 2025",
+    "dateTime": "2025-01-06",
+    "type": "Industry event",
+    "title": "F&M Associates joins the Bangladesh Build Expo",
+    "summary": "Meet our product specialists and laboratory team at this year's construction and infrastructure showcase in Dhaka.",
+    "description": "The Bangladesh Build Expo brings together the people shaping the country's construction and infrastructure sector. F&M Associates will be there to share practical advice on construction chemicals, flooring systems, waterproofing and equipment support, with product specialists available for project conversations throughout the event.",
+    "image": "expo-event",
+    "gallery": [
+      {
+        "image": "expo-event",
+        "caption": "F&M Associates at the Bangladesh Build Expo",
+        "_id": "6b2ca047bf9c9d211ae60cb0"
+      },
+      {
+        "image": "expo-booth",
+        "caption": "Product information and technical resources at the booth",
+        "_id": "6b2ca047bf9c9d211ae60cb1"
+      },
+      {
+        "image": "expo-team",
+        "caption": "Our team meeting visitors and project partners",
+        "_id": "6b2ca047bf9c9d211ae60cb2"
+      },
+      {
+        "image": "product-display",
+        "caption": "Construction solutions on display",
+        "_id": "6b2ca047bf9c9d211ae60cb3"
+      }
+    ],
+    "published": true,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.173Z",
+    "updatedAt": "2026-12-24T04:32:07.173Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cb4",
+    "slug": "waterproofing-system-guide",
+    "date": "21 Nov 2024",
+    "dateTime": "2024-11-21",
+    "type": "Technical insight",
+    "title": "Choosing the right waterproofing system for a project",
+    "summary": "A practical guide to matching substrate conditions, exposure and construction timelines with the right waterproofing approach.",
+    "description": "A waterproofing system performs best when it is selected around the conditions of the project, not simply the name of the product. Our technical team looks at the substrate, water pressure, exposure, detailing and installation schedule before recommending a system. That process helps reduce rework and gives the application team a clearer path from preparation to final inspection.",
+    "image": "waterproofing-application",
+    "gallery": [
+      {
+        "image": "waterproofing-application",
+        "caption": "Waterproofing application on a prepared surface",
+        "_id": "6b2ca047bf9c9d211ae60cb5"
+      },
+      {
+        "image": "surface-preparation",
+        "caption": "Preparing the substrate before application",
+        "_id": "6b2ca047bf9c9d211ae60cb6"
+      },
+      {
+        "image": "waterproofing-detail",
+        "caption": "Careful treatment of a construction joint",
+        "_id": "6b2ca047bf9c9d211ae60cb7"
+      },
+      {
+        "image": "application-inspection",
+        "caption": "Inspection during the application process",
+        "_id": "6b2ca047bf9c9d211ae60cb8"
+      }
+    ],
+    "published": true,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.173Z",
+    "updatedAt": "2026-12-24T04:32:07.173Z"
+  }
+]

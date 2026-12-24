@@ -1,0 +1,1516 @@
+{
+  "exportedAt": "2026-12-24T05:13:57.937Z",
+  "database": "fnm_associates",
+  "collections": {
+    "adminusers": [
+      {
+        "_id": "6b2c9d8b3e155a4f00fb6e75",
+        "name": "F&M Admin",
+        "email": "admin@fnmassociates.com",
+        "passwordHash": "$2a$12$4qU4ApfHrKlGFW7uMBb92Ow8eDLvK0IN4oAZp6f2pn8eh776M3lRO",
+        "role": "superadmin",
+        "avatar": "",
+        "isActive": true,
+        "createdAt": "2026-12-24T04:20:27.061Z",
+        "updatedAt": "2026-12-24T05:10:31.407Z",
+        "__v": 0,
+        "lastLoginAt": "2026-12-24T05:10:31.401Z"
+      }
+    ],
+    "sitesettings": [
+      {
+        "_id": "6b2c9d8a0cd25eacd0697903",
+        "key": "main",
+        "__v": 0,
+        "achievements": [
+          {
+            "year": "2013",
+            "title": "Establishment in Dhaka",
+            "detail": "F&M Associates was founded in Dhaka, beginning import operations in specialized industrial and construction chemicals.",
+            "_id": "6b2ca045bf9c9d211ae60c37"
+          },
+          {
+            "year": "2016",
+            "title": "Warehouse Expansion",
+            "detail": "Established strategic central warehousing for moisture-sensitive chemicals and bulk raw materials in Dhaka.",
+            "_id": "6b2ca045bf9c9d211ae60c38"
+          },
+          {
+            "year": "2019",
+            "title": "Division Expansion",
+            "detail": "Formalized three distinct trading divisions: Construction Chemicals, Pigments & Coatings, and Automobile Engineering.",
+            "_id": "6b2ca045bf9c9d211ae60c39"
+          },
+          {
+            "year": "2021",
+            "title": "Major Infrastructure Supply",
+            "detail": "Secured supply frameworks for key metro transit stations, industrial parks, and high-rise commercial structures.",
+            "_id": "6b2ca045bf9c9d211ae60c3a"
+          },
+          {
+            "year": "2023",
+            "title": "Direct Manufacturer Partnerships",
+            "detail": "Expanded direct trading agreements with verified chemical synthesizers and precision gearbox manufacturers in Asia and Europe.",
+            "_id": "6b2ca045bf9c9d211ae60c3b"
+          },
+          {
+            "year": "2026",
+            "title": "Nationwide B2B Network",
+            "detail": "Continuing to supply leading construction conglomerates, paint manufacturers, and industrial rolling mills across Bangladesh.",
+            "_id": "6b2ca045bf9c9d211ae60c3c"
+          }
+        ],
+        "commitments": [
+          {
+            "number": "01",
+            "title": "Reliable International Sourcing",
+            "description": "Vetted international manufacturers ensuring consistent chemical purity, engineering precision, and global regulatory compliance.",
+            "_id": "6b2ca045bf9c9d211ae60c2d"
+          },
+          {
+            "number": "02",
+            "title": "Industry-Focused Product Portfolio",
+            "description": "Curated range specifically aligned with Bangladesh's growing construction, paint & coatings, and mechanical industrial demands.",
+            "_id": "6b2ca045bf9c9d211ae60c2e"
+          },
+          {
+            "number": "03",
+            "title": "Customer-Oriented Approach",
+            "description": "Dedicated B2B account management, swift specification assistance, and transparent supply timeline tracking for every commercial client.",
+            "_id": "6b2ca045bf9c9d211ae60c2f"
+          },
+          {
+            "number": "04",
+            "title": "Professional Business Relationships",
+            "description": "Decade-long partnerships with local enterprise contractors, industrial plants, and premier development consortiums.",
+            "_id": "6b2ca045bf9c9d211ae60c30"
+          },
+          {
+            "number": "05",
+            "title": "Commitment to Quality",
+            "description": "Stringent batch verification, authentic documentation, manufacturer certificates of analysis, and uncompromised supply integrity.",
+            "_id": "6b2ca045bf9c9d211ae60c31"
+          }
+        ],
+        "companyInfo": {
+          "name": "F&M ASSOCIATES",
+          "shortName": "F&M",
+          "tagline": "Building Connections. Delivering Quality. Supporting Industries.",
+          "businessCategory": "Importer & Supplier of Industrial, Construction and Engineering Solutions",
+          "aboutShort": "F&M Associates is a premier importer and supplier of specialized industrial, construction chemicals, pigments & coatings, and automobile engineering solutions in Bangladesh.",
+          "aboutFull": "F&M Associates is an established Bangladesh-based import and supply firm connecting local industries with international manufacturers of industrial solutions. Operating across three core divisions—Construction Chemicals, Pigments & Coatings, and Automobile Engineering—we deliver world-class materials, seamless import coordination, and reliable B2B supply partnerships.",
+          "establishedYear": 2013,
+          "address": "Paramount Concord Tower, 9, Shahid Nazrul Islam Sarak, Hatkhola, Tikatoli, Dhaka, Bangladesh.",
+          "room": "(GF) Room No-GH, Dhaka-1203",
+          "phones": [
+            "+88 01733448996",
+            "+8802226639944"
+          ],
+          "email": "associatesfm3@gmail.com",
+          "businessHours": "Sunday – Thursday, 9:00 AM – 6:00 PM",
+          "divisions": [
+            {
+              "id": "construction-chemicals",
+              "number": "01",
+              "title": "Construction Chemicals",
+              "slug": "construction-chemicals",
+              "eyebrow": "DIVISION 01",
+              "tagline": "Building Connections. Delivering Quality.",
+              "description": "Reliable construction chemical sourcing and supply solutions supporting modern construction and infrastructure requirements.",
+              "image": "/assets/hero/hero-construction-chemicals.png",
+              "categories": [
+                "Concrete Mortar & Admixture",
+                "Flooring & Hardener",
+                "Grouting & Sealing",
+                "Bonding & Adhesives",
+                "Waterproofing",
+                "Epoxy & PU Flooring"
+              ]
+            },
+            {
+              "id": "pigments-coatings",
+              "number": "02",
+              "title": "Pigments & Coatings",
+              "slug": "pigments-coatings",
+              "eyebrow": "DIVISION 02",
+              "tagline": "Color. Quality. Industrial Possibilities.",
+              "description": "Connecting industries with suitable pigment and coating-related products for diverse commercial and industrial applications.",
+              "image": "/assets/hero/hero-pigments-coatings.png",
+              "categories": [
+                "Organic & Inorganic Pigments",
+                "Industrial Coatings",
+                "Protective Surface Finishes",
+                "Color Masterbatches"
+              ]
+            },
+            {
+              "id": "automobile-engineering",
+              "number": "03",
+              "title": "Automobile Engineering",
+              "slug": "automobile-engineering",
+              "eyebrow": "DIVISION 03",
+              "tagline": "Engineering Solutions for Industry.",
+              "description": "Reliable sourcing and supply solutions for automobile engineering products and evolving business requirements.",
+              "image": "/assets/hero/hero-automobile-engineering.png",
+              "categories": [
+                "Power Transmission Components",
+                "Industrial Gearboxes",
+                "Electric Motors",
+                "Precision Bearings",
+                "Drive Assemblies"
+              ]
+            }
+          ]
+        },
+        "contactDetails": {
+          "address": "Paramount Concord Tower 9, Shahid Najrul Islam Sarak, Hatkhola, Tikatuli, (GF) Room No-GH, Dhaka-1203, Bangladesh.",
+          "phones": [
+            "+88 01733448996",
+            "+8802226639944"
+          ],
+          "email": "associatesfm3@gmail.com",
+          "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.8015355621783!2d90.41755947437429!3d23.718780339991294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b9355c796d0f%3A0xc0d81853116e05eb!2sParamount%20Concord!5e0!3m2!1sen!2sbd!4v1789307988301!5m2!1sen!2sbd"
+        },
+        "createdAt": "2026-12-24T04:20:27.147Z",
+        "processStages": [
+          {
+            "step": "01",
+            "title": "Understand Requirements",
+            "description": "In-depth review of industrial project specifications, chemical grades, mechanical tolerances, and delivery volumes.",
+            "_id": "6b2ca045bf9c9d211ae60c32"
+          },
+          {
+            "step": "02",
+            "title": "International Sourcing",
+            "description": "Direct engagement with accredited global chemical synthesisers and engineering equipment manufacturers.",
+            "_id": "6b2ca045bf9c9d211ae60c33"
+          },
+          {
+            "step": "03",
+            "title": "Import & Coordination",
+            "description": "Seamless customs documentation, regulatory compliance, quality control inspection, and port clearance.",
+            "_id": "6b2ca045bf9c9d211ae60c34"
+          },
+          {
+            "step": "04",
+            "title": "Local Supply",
+            "description": "Strategic warehousing, safe chemical handling, and on-time distribution to project sites and factories across Bangladesh.",
+            "_id": "6b2ca045bf9c9d211ae60c35"
+          },
+          {
+            "step": "05",
+            "title": "Long-Term Partnership",
+            "description": "Continuous inventory continuity, post-supply commercial support, and collaborative supply chain scaling.",
+            "_id": "6b2ca045bf9c9d211ae60c36"
+          }
+        ],
+        "updatedAt": "2026-12-24T04:44:44.088Z",
+        "heroSlides": [
+          {
+            "id": 1,
+            "image": "/assets/hero/hero-construction-chemicals.png",
+            "fallback": "/Asset/hero/Construction Chemicals at Work.png",
+            "number": "01",
+            "divisionTitle": "Construction Chemicals",
+            "divisionSubtitle": "Admixtures, Grouts & Waterproofing",
+            "eyebrow": "CONSTRUCTION CHEMICALS",
+            "headline": "Building Connections. Delivering Quality.",
+            "description": "Reliable construction chemical sourcing and supply solutions supporting modern infrastructure and commercial requirements across Bangladesh.",
+            "primaryCtaText": "Explore Construction Chemicals",
+            "primaryCtaLink": "/divisions/construction-chemicals",
+            "secondaryCtaText": "Contact Our Team",
+            "secondaryCtaLink": "/contact",
+            "stats": "120+ Infrastructure Projects",
+            "_id": "6b2ca045bf9c9d211ae60c3d"
+          },
+          {
+            "id": 2,
+            "image": "/assets/hero/hero-pigments-coatings.png",
+            "fallback": "/Asset/hero/Vibrant Paints and Pigments Studio Banner.png",
+            "number": "02",
+            "divisionTitle": "Pigments & Coatings",
+            "divisionSubtitle": "Industrial Oxides & Surface Finishes",
+            "eyebrow": "PIGMENTS & COATINGS",
+            "headline": "Color. Quality. Industrial Possibilities.",
+            "description": "Connecting manufacturing plants with certified synthetic iron oxides, masterbatches, and anticorrosive protective coating systems.",
+            "primaryCtaText": "Explore Pigments & Coatings",
+            "primaryCtaLink": "/divisions/pigments-coatings",
+            "secondaryCtaText": "Contact Our Team",
+            "secondaryCtaLink": "/contact",
+            "stats": "ASTM & ISO Certified",
+            "_id": "6b2ca045bf9c9d211ae60c3e"
+          },
+          {
+            "id": 3,
+            "image": "/assets/hero/hero-automobile-engineering.png",
+            "fallback": "/Asset/hero/Automotive Engineering in Blue and Steel.png",
+            "number": "03",
+            "divisionTitle": "Automobile Engineering",
+            "divisionSubtitle": "Gearboxes, Motors & Bearings",
+            "eyebrow": "AUTOMOBILE ENGINEERING",
+            "headline": "Engineering Solutions for Industry.",
+            "description": "Dependable sourcing and supply solutions for heavy-duty industrial helical gearboxes, premium efficiency motors, and precision roller bearings.",
+            "primaryCtaText": "Explore Engineering",
+            "primaryCtaLink": "/divisions/automobile-engineering",
+            "secondaryCtaText": "Contact Our Team",
+            "secondaryCtaLink": "/contact",
+            "stats": "High-Torque Drives",
+            "_id": "6b2ca045bf9c9d211ae60c3f"
+          }
+        ],
+        "branding": {
+          "frontendLogo": "/uploads/1798087473000-logo.png",
+          "adminLogo": "/uploads/1798087479096-logo.png",
+          "favicon": "/uploads/1798087482817-logo.png"
+        }
+      }
+    ],
+    "categories": [
+      {
+        "_id": "6b2ca046bf9c9d211ae60c5d",
+        "slug": "concrete-mortar-admixture",
+        "division": "construction-chemicals",
+        "divisionName": "Construction Chemicals",
+        "name": "Concrete Mortar & Admixture",
+        "summary": "High-performance water reducers, plasticizers, and set-retarding chemical agents for structural concrete.",
+        "icon": "Layers",
+        "image": "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 0,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.793Z",
+        "updatedAt": "2026-12-24T04:32:06.793Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c5e",
+        "slug": "flooring-hardener",
+        "division": "construction-chemicals",
+        "divisionName": "Construction Chemicals",
+        "name": "Flooring & Hardener",
+        "summary": "Metallic and non-metallic dry shake surface hardeners and liquid chemical densifiers for heavy-duty floors.",
+        "icon": "Shield",
+        "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 1,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c5f",
+        "slug": "grouting-sealing",
+        "division": "construction-chemicals",
+        "divisionName": "Construction Chemicals",
+        "name": "Grouting & Sealing",
+        "summary": "Non-shrink cementitious and epoxy grouts, polyurethane joint sealants for bridges, columns, and foundations.",
+        "icon": "Anchor",
+        "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 2,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c60",
+        "slug": "bonding-adhesives",
+        "division": "construction-chemicals",
+        "divisionName": "Construction Chemicals",
+        "name": "Bonding & Adhesives",
+        "summary": "Epoxy bonding agents and polymer emulsions connecting fresh concrete to hardened concrete surfaces.",
+        "icon": "Link2",
+        "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 3,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c61",
+        "slug": "waterproofing",
+        "division": "construction-chemicals",
+        "divisionName": "Construction Chemicals",
+        "name": "Waterproofing Solutions",
+        "summary": "Crystalline capillary waterproofing, elastomeric polymer coatings, and liquid membranes for basements and roofs.",
+        "icon": "Droplets",
+        "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 4,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c62",
+        "slug": "epoxy-pu-flooring",
+        "division": "construction-chemicals",
+        "divisionName": "Construction Chemicals",
+        "name": "Epoxy & PU Flooring",
+        "summary": "Seamless hygienic epoxy screeds, self-leveling resin finishes, and polyurethane coatings for industrial floors.",
+        "icon": "Sparkles",
+        "image": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 5,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c63",
+        "slug": "organic-inorganic-pigments",
+        "division": "pigments-coatings",
+        "divisionName": "Pigments & Coatings",
+        "name": "Organic & Inorganic Pigments",
+        "summary": "Premium grade pigments providing superior dispersion, lightfastness, and tinting strength for plastics and paints.",
+        "icon": "Palette",
+        "image": "https://images.unsplash.com/photo-1595078475328-1ab05d0a6a0e?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 6,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c64",
+        "slug": "industrial-coatings",
+        "division": "pigments-coatings",
+        "divisionName": "Pigments & Coatings",
+        "name": "Industrial Coatings",
+        "summary": "Corrosion-resistant primers, heat-tolerant polyurethane topcoats, and specialty industrial protective finishes.",
+        "icon": "Paintbrush",
+        "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 7,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c65",
+        "slug": "automobile-engineering-products",
+        "division": "automobile-engineering",
+        "divisionName": "Automobile Engineering",
+        "name": "Automobile Engineering Products",
+        "summary": "Heavy mechanical assemblies, precision couplings, transmission gears, and industrial driveline components.",
+        "icon": "Wrench",
+        "image": "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 8,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c66",
+        "slug": "power-transmission",
+        "division": "automobile-engineering",
+        "divisionName": "Automobile Engineering",
+        "name": "Power Transmission & Drives",
+        "summary": "Heavy-duty speed reducers, electric motors, and precision bearing components for demanding industrial drive machinery.",
+        "icon": "Cpu",
+        "image": "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 9,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.796Z",
+        "updatedAt": "2026-12-24T04:32:06.796Z"
+      }
+    ],
+    "products": [
+      {
+        "_id": "6b2ca046bf9c9d211ae60c68",
+        "slug": "superplasticizer-concrete-admixture",
+        "category": "concrete-mortar-admixture",
+        "division": "construction-chemicals",
+        "type": "Chemical Admixture",
+        "name": "Polycarboxylate High-Range Water Reducer",
+        "grade": "Type F Superplasticizer",
+        "summary": "Third-generation polycarboxylate ether based superplasticizer engineered for high-performance, flowable concrete.",
+        "description": "Formulated for ready-mix and precast concrete manufacturing, delivering up to 35% water reduction without segregation. Significantly accelerates early and ultimate compressive strength while maintaining extended slump retention even under elevated tropical temperatures.",
+        "specs": [
+          {
+            "label": "Chemical Base",
+            "value": "Modified Polycarboxylate Ether (PCE)",
+            "_id": "6b2ca046bf9c9d211ae60c69"
+          },
+          {
+            "label": "Specific Gravity",
+            "value": "1.08 ± 0.02 at 25°C",
+            "_id": "6b2ca046bf9c9d211ae60c6a"
+          },
+          {
+            "label": "Chloride Content",
+            "value": "Nil (< 0.1% as per BS 5075)",
+            "_id": "6b2ca046bf9c9d211ae60c6b"
+          },
+          {
+            "label": "Standard Compliance",
+            "value": "ASTM C494 Type F & G, EN 934-2",
+            "_id": "6b2ca046bf9c9d211ae60c6c"
+          },
+          {
+            "label": "Recommended Dosage",
+            "value": "0.5% – 2.0% by weight of cementitious material",
+            "_id": "6b2ca046bf9c9d211ae60c6d"
+          }
+        ],
+        "applications": [
+          "High-rise structural columns and shear walls",
+          "Self-compacting concrete (SCC) applications",
+          "Precast bridge girders and spun piles",
+          "Mass concrete foundations requiring controlled heat of hydration"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.896Z",
+        "updatedAt": "2026-12-24T04:32:06.896Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c6e",
+        "slug": "non-metallic-floor-hardener",
+        "category": "flooring-hardener",
+        "division": "construction-chemicals",
+        "type": "Dry Shake Hardener",
+        "name": "Mineral Aggregate Floor Hardener",
+        "grade": "Heavy-Duty Monolithic Finish",
+        "summary": "Pre-blended dry shake mineral hardener applied monolithically over fresh concrete floors to resist abrasion.",
+        "description": "Composed of carefully graded quartz aggregates, Portland cement, and special plasticizing agents. Designed for monolithic incorporation into the surface of fresh concrete slabs to create an extremely dense, wear-resistant, and dust-free surface.",
+        "specs": [
+          {
+            "label": "Aggregate Hardness",
+            "value": "7 to 8 on Mohs scale",
+            "_id": "6b2ca046bf9c9d211ae60c6f"
+          },
+          {
+            "label": "Compressive Strength",
+            "value": "> 70 MPa (at 28 days)",
+            "_id": "6b2ca046bf9c9d211ae60c70"
+          },
+          {
+            "label": "Application Rate",
+            "value": "3.5 – 5.0 kg/m² depending on traffic grade",
+            "_id": "6b2ca046bf9c9d211ae60c71"
+          },
+          {
+            "label": "Packaging",
+            "value": "25 kg moisture-resistant craft bags",
+            "_id": "6b2ca046bf9c9d211ae60c72"
+          }
+        ],
+        "applications": [
+          "Industrial logistics hubs and distribution centers",
+          "Manufacturing plant production floors",
+          "Commercial basement parking decks",
+          "Textile and garment warehouse bays"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.896Z",
+        "updatedAt": "2026-12-24T04:32:06.896Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c73",
+        "slug": "non-shrink-cementitious-grout",
+        "category": "grouting-sealing",
+        "division": "construction-chemicals",
+        "type": "Structural Grout",
+        "name": "High-Strength Non-Shrink Grout",
+        "grade": "Precision Flowable Formulation",
+        "summary": "Free-flowing, non-shrink cementitious precision grout for machinery baseplates and structural column anchoring.",
+        "description": "A single-component pre-mixed grout requiring only the addition of clean water. Provides dual-phase expansion in both plastic and hardened states to completely compensate for shrinkage, ensuring 100% bearing contact area under machinery.",
+        "specs": [
+          {
+            "label": "Compressive Strength (1 Day)",
+            "value": "≥ 25 MPa",
+            "_id": "6b2ca046bf9c9d211ae60c74"
+          },
+          {
+            "label": "Compressive Strength (28 Days)",
+            "value": "≥ 65 MPa",
+            "_id": "6b2ca046bf9c9d211ae60c75"
+          },
+          {
+            "label": "Expansion",
+            "value": "Controlled positive expansion up to 1.5%",
+            "_id": "6b2ca046bf9c9d211ae60c76"
+          },
+          {
+            "label": "Yield",
+            "value": "Approx. 13 liters per 25 kg bag",
+            "_id": "6b2ca046bf9c9d211ae60c77"
+          }
+        ],
+        "applications": [
+          "Heavy turbine, generator, and press baseplates",
+          "Precast concrete beam and column connections",
+          "Structural steel column baseplates",
+          "Anchor bolts and rail bed grouting"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.896Z",
+        "updatedAt": "2026-12-24T04:32:06.896Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c78",
+        "slug": "crystalline-capillary-waterproofing",
+        "category": "waterproofing",
+        "division": "construction-chemicals",
+        "type": "Waterproofing System",
+        "name": "Crystalline Slurry Waterproofing Compound",
+        "grade": "Deep Penetrating Active Formula",
+        "summary": "Permanent integral crystalline treatment reacting with moisture and free lime to seal micro-cracks inside concrete.",
+        "description": "An advanced chemical treatment applied as a slurry coat to concrete surfaces. Active chemicals migrate through capillary pores via osmosis to form insoluble dendritic crystalline structures, blocking moisture passage even under severe hydrostatic pressure.",
+        "specs": [
+          {
+            "label": "Hydrostatic Head Resistance",
+            "value": "> 12 bar (120 meters of water pressure)",
+            "_id": "6b2ca046bf9c9d211ae60c79"
+          },
+          {
+            "label": "Self-Healing Crack Width",
+            "value": "Seals micro-cracks up to 0.4 mm",
+            "_id": "6b2ca046bf9c9d211ae60c7a"
+          },
+          {
+            "label": "Permeability Reduction",
+            "value": "> 85% compared to untreated control",
+            "_id": "6b2ca046bf9c9d211ae60c7b"
+          },
+          {
+            "label": "Toxicity",
+            "value": "Safe for potable water contact (certified)",
+            "_id": "6b2ca046bf9c9d211ae60c7c"
+          }
+        ],
+        "applications": [
+          "Subterranean basement retaining walls and raft slabs",
+          "Water treatment reservoirs and elevated storage tanks",
+          "Tunnel linings, bridge abutments, and culverts",
+          "Swimming pools and elevator pit enclosures"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1517646287270-a5a9ca602e5c?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.896Z",
+        "updatedAt": "2026-12-24T04:32:06.896Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c7d",
+        "slug": "self-leveling-epoxy-flooring",
+        "category": "epoxy-pu-flooring",
+        "division": "construction-chemicals",
+        "type": "Resin Flooring",
+        "name": "Solvent-Free Self-Leveling Epoxy Topping",
+        "grade": "Cleanroom & Industrial Grade",
+        "summary": "High-gloss seamless epoxy floor topping designed for sterile environments and chemical-intensive industrial zones.",
+        "description": "A 3-part solvent-free pigmented epoxy resin system applied at 1.5mm to 3.0mm thickness. Delivers an impervious, mirror-smooth hygienic surface with extraordinary chemical resistance and cleanability.",
+        "specs": [
+          {
+            "label": "Tensile Strength",
+            "value": "≥ 25 MPa",
+            "_id": "6b2ca046bf9c9d211ae60c7e"
+          },
+          {
+            "label": "Flexural Strength",
+            "value": "≥ 40 MPa",
+            "_id": "6b2ca046bf9c9d211ae60c7f"
+          },
+          {
+            "label": "Shore D Hardness",
+            "value": "82 – 86",
+            "_id": "6b2ca046bf9c9d211ae60c80"
+          },
+          {
+            "label": "Chemical Resistance",
+            "value": "Resistant to dilute acids, alkalis, oils, and fuels",
+            "_id": "6b2ca046bf9c9d211ae60c81"
+          }
+        ],
+        "applications": [
+          "Pharmaceutical cleanrooms and healthcare laboratories",
+          "Electronics and precision component assembly units",
+          "Food and beverage packaging facilities",
+          "Automotive showrooms and aircraft hangars"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.896Z",
+        "updatedAt": "2026-12-24T04:32:06.896Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c82",
+        "slug": "iron-oxide-synthetic-pigments",
+        "category": "organic-inorganic-pigments",
+        "division": "pigments-coatings",
+        "type": "Inorganic Pigments",
+        "name": "Synthetic Iron Oxide Red & Yellow Pigments",
+        "grade": "Micronized Coating & Plastics Grade",
+        "summary": "High-purity synthetic iron oxide pigments offering superior tinting strength, thermal stability, and weather resistance.",
+        "description": "Precision-manufactured iron oxide pigments (Fe2O3 and FeOOH) micronized for effortless wet dispersion. Unaffected by UV degradation, atmospheric pollutants, or cement alkalinity, ensuring permanent color retention.",
+        "specs": [
+          {
+            "label": "Fe2O3 Purity",
+            "value": "≥ 96.0%",
+            "_id": "6b2ca046bf9c9d211ae60c83"
+          },
+          {
+            "label": "Oil Absorption",
+            "value": "18 – 25 g/100g",
+            "_id": "6b2ca046bf9c9d211ae60c84"
+          },
+          {
+            "label": "Heat Resistance",
+            "value": "Up to 300°C",
+            "_id": "6b2ca046bf9c9d211ae60c85"
+          },
+          {
+            "label": "Weather Fastness",
+            "value": "8 on Blue Wool Scale",
+            "_id": "6b2ca046bf9c9d211ae60c86"
+          }
+        ],
+        "applications": [
+          "Decorative concrete pavers, terrazzo, and colored mortars",
+          "Architectural paints, coil coatings, and industrial enamels",
+          "Masterbatches for polyethylene, PVC, and polypropylene",
+          "Ceramic glazes and rubber compounding"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1595078475328-1ab05d0a6a0e?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.896Z",
+        "updatedAt": "2026-12-24T04:32:06.896Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c87",
+        "slug": "zinc-rich-epoxy-primer",
+        "category": "industrial-coatings",
+        "division": "pigments-coatings",
+        "type": "Protective Primer",
+        "name": "Two-Component Zinc-Rich Epoxy Coating",
+        "grade": "Heavy-Duty Galvanic Protection",
+        "summary": "High-solids polyamide-cured epoxy primer packed with metallic zinc dust for galvanic corrosion prevention on steel.",
+        "description": "Acts as a sacrificial anode when exposed to corrosive marine or industrial atmospheres. Prevents rust creep underneath the paint film even when mechanical damage scratches through the coating to the underlying steel substrate.",
+        "specs": [
+          {
+            "label": "Zinc Dust in Dry Film",
+            "value": "≥ 80% by weight (conforms to ISO 12944)",
+            "_id": "6b2ca046bf9c9d211ae60c88"
+          },
+          {
+            "label": "Volume Solids",
+            "value": "65 ± 2%",
+            "_id": "6b2ca046bf9c9d211ae60c89"
+          },
+          {
+            "label": "Dry Film Thickness (DFT)",
+            "value": "50 – 75 microns per coat",
+            "_id": "6b2ca046bf9c9d211ae60c8a"
+          },
+          {
+            "label": "Salt Spray Resistance",
+            "value": "> 3000 hours (ASTM B117)",
+            "_id": "6b2ca046bf9c9d211ae60c8b"
+          }
+        ],
+        "applications": [
+          "Structural steel bridges, flyovers, and port cranes",
+          "Offshore platforms and marine terminal installations",
+          "Petrochemical refinery pipeline racks and storage tanks",
+          "Heavy industrial manufacturing plant frames"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.897Z",
+        "updatedAt": "2026-12-24T04:32:06.897Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c8c",
+        "slug": "industrial-helical-gearboxes",
+        "category": "power-transmission",
+        "division": "automobile-engineering",
+        "type": "Gearboxes",
+        "name": "Heavy-Duty Helical & Bevel Gearbox",
+        "grade": "High-Torque Industrial Reducer",
+        "summary": "Rugged cast-iron housed helical gear reduction units engineered for continuous high-torque industrial machinery.",
+        "description": "Engineered with case-hardened alloy steel gears and precision ground teeth for optimal mesh efficiency, reduced vibration, and whisper-quiet operation. Flexible mounting options with solid or hollow shaft configurations.",
+        "specs": [
+          {
+            "label": "Reduction Ratios",
+            "value": "1.25:1 to 450:1 in multi-stage configurations",
+            "_id": "6b2ca046bf9c9d211ae60c8d"
+          },
+          {
+            "label": "Output Torque Capacity",
+            "value": "Up to 50,000 Nm",
+            "_id": "6b2ca046bf9c9d211ae60c8e"
+          },
+          {
+            "label": "Housing Material",
+            "value": "High-grade spheroidal graphite ductile iron",
+            "_id": "6b2ca046bf9c9d211ae60c8f"
+          },
+          {
+            "label": "Lubrication",
+            "value": "Splash lubrication with synthetic gear oil",
+            "_id": "6b2ca046bf9c9d211ae60c90"
+          }
+        ],
+        "applications": [
+          "Heavy mining and quarry bulk conveyors",
+          "Cement plant bucket elevators and ball mill drives",
+          "Water treatment clarifiers and chemical agitators",
+          "Steel rolling mill transfer tables"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.897Z",
+        "updatedAt": "2026-12-24T04:32:06.897Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c91",
+        "slug": "three-phase-induction-motors",
+        "category": "power-transmission",
+        "division": "automobile-engineering",
+        "type": "Electric Motors",
+        "name": "IE3 Premium Efficiency Induction Motors",
+        "grade": "Cast Iron Frame TEFC",
+        "summary": "High-efficiency three-phase squirrel cage induction motors delivering energy savings and dependable duty cycles.",
+        "description": "Built to IEC 60034 standards with cast iron frames, Class F insulation (Class B temperature rise limit), and IP55 environmental sealing. Optimized stator windings ensure high power factor and superior thermal longevity.",
+        "specs": [
+          {
+            "label": "Power Output",
+            "value": "0.75 kW to 315 kW",
+            "_id": "6b2ca046bf9c9d211ae60c92"
+          },
+          {
+            "label": "Efficiency Rating",
+            "value": "IE3 (Premium Efficiency as per IEC 60034-30)",
+            "_id": "6b2ca046bf9c9d211ae60c93"
+          },
+          {
+            "label": "Voltage / Frequency",
+            "value": "400V / 50Hz (Customizable for 415V/380V)",
+            "_id": "6b2ca046bf9c9d211ae60c94"
+          },
+          {
+            "label": "Enclosure Protection",
+            "value": "IP55 (Dust-protected & water-jet resistant)",
+            "_id": "6b2ca046bf9c9d211ae60c95"
+          }
+        ],
+        "applications": [
+          "Industrial centrifugal pumps and boiler feed systems",
+          "Air compressors, blowers, and induced draft fans",
+          "Automated manufacturing assembly conveyors",
+          "Textile processing machinery and cooling towers"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.897Z",
+        "updatedAt": "2026-12-24T04:32:06.897Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c96",
+        "slug": "precision-spherical-roller-bearings",
+        "category": "power-transmission",
+        "division": "automobile-engineering",
+        "type": "Bearings",
+        "name": "High-Load Spherical Roller Bearings",
+        "grade": "Self-Aligning Heavy Duty",
+        "summary": "Self-aligning spherical roller bearings built to absorb severe radial loads and angular misalignment in rotating shafts.",
+        "description": "Manufactured from ultra-clean vacuum-degassed chrome bearing steel. Symmetrical rollers and precision machined brass cages ensure smooth load distribution, low friction operating temperatures, and exceptional fatigue lifespan.",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "High-Carbon Chromium Steel (100Cr6 / SAE 52100)",
+            "_id": "6b2ca046bf9c9d211ae60c97"
+          },
+          {
+            "label": "Cage Type",
+            "value": "Machined Solid Brass (MB) / Pressed Steel (CC)",
+            "_id": "6b2ca046bf9c9d211ae60c98"
+          },
+          {
+            "label": "Internal Clearance",
+            "value": "Normal, C3, and C4 radial clearance",
+            "_id": "6b2ca046bf9c9d211ae60c99"
+          },
+          {
+            "label": "Angular Misalignment Tolerance",
+            "value": "Up to 2° under nominal load",
+            "_id": "6b2ca046bf9c9d211ae60c9a"
+          }
+        ],
+        "applications": [
+          "Heavy industrial vibrating screens and crushers",
+          "Continuous casting rollers and heavy gear drives",
+          "Pulp & paper manufacturing drying cylinders",
+          "Marine propulsion shafting and stern tube bearings"
+        ],
+        "images": [
+          "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&h=600&q=85",
+          "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&h=600&q=85"
+        ],
+        "featured": false,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.897Z",
+        "updatedAt": "2026-12-24T04:32:06.897Z"
+      }
+    ],
+    "projects": [
+      {
+        "_id": "6b2ca046bf9c9d211ae60c9c",
+        "slug": "metro-rail-station-infrastructure",
+        "title": "Urban Transit & Infrastructure Sourcing",
+        "category": "Infrastructure",
+        "division": "Construction Chemicals",
+        "location": "Dhaka, Bangladesh",
+        "year": "2023–2024",
+        "summary": "Supplying high-strength non-shrink precision grouts and crystalline capillary waterproofing compounds for transit stations and structural piers.",
+        "description": "Sourced and coordinated delivery of specialized non-shrink cementitious grouts for heavy precast structural segment bedding, alongside deep-penetration capillary crystalline waterproofing treatments for below-grade foundation retaining walls and ticket concourses.",
+        "scope": [
+          "Precision machine baseplate grouting",
+          "Foundation wall waterproof slurry application supply",
+          "Batch certification and manufacturer COA verification"
+        ],
+        "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&h=650&q=85",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.998Z",
+        "updatedAt": "2026-12-24T04:32:06.998Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c9d",
+        "slug": "textile-industrial-park-flooring",
+        "title": "Industrial Manufacturing Facility Flooring",
+        "category": "Industrial Plant",
+        "division": "Construction Chemicals",
+        "location": "Gazipur & Narayanganj Industrial Corridor",
+        "year": "2022–2023",
+        "summary": "Bulk import and distribution of monolithic mineral dry-shake hardeners and self-leveling industrial epoxy resin systems.",
+        "description": "Coordinated the importation and site-delivery of over 120 metric tons of non-metallic mineral aggregate floor hardener for high-traffic textile spinning and garment assembly units, coupled with chemical-resistant hygienic epoxy coatings in processing sections.",
+        "scope": [
+          "Monolithic floor hardener bulk supply",
+          "Solvent-free self-leveling epoxy resin coatings",
+          "Scheduled staged delivery adhering to construction phasing"
+        ],
+        "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&h=650&q=85",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.998Z",
+        "updatedAt": "2026-12-24T04:32:06.998Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c9e",
+        "slug": "steel-rolling-mill-power-drives",
+        "title": "Heavy Mechanical Drives & Power Transmission",
+        "category": "Engineering",
+        "division": "Automobile Engineering",
+        "location": "Chittagong Industrial Zone",
+        "year": "2023",
+        "summary": "Supply of heavy-duty industrial helical gearboxes, high-torque couplings, and precision spherical roller bearings.",
+        "description": "Procured and delivered custom-geared heavy reduction drives and high-capacity self-aligning spherical roller bearings for raw material conveyors and hot rolling mill delivery tables under demanding thermal and continuous load conditions.",
+        "scope": [
+          "Heavy helical gear reduction drives",
+          "Spherical roller bearings with machined brass cages",
+          "Direct technical liaison with European engineering manufacturer"
+        ],
+        "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&h=650&q=85",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.998Z",
+        "updatedAt": "2026-12-24T04:32:06.998Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60c9f",
+        "slug": "commercial-tower-protective-coatings",
+        "title": "High-Rise Commercial Facade & Protective Systems",
+        "category": "Commercial",
+        "division": "Pigments & Coatings",
+        "location": "Motijheel / Gulshan Commercial Area, Dhaka",
+        "year": "2024",
+        "summary": "High-solids two-component zinc-rich primers and weather-fast inorganic pigment solutions for architectural facades.",
+        "description": "Supplied anticorrosive epoxy primers and UV-stable synthetic iron oxide pigments for structural steel canopies, rooftop plant rooms, and decorative exterior coatings, offering extended lifecycle durability in humid urban atmospheres.",
+        "scope": [
+          "Zinc-rich epoxy anticorrosive coating primers",
+          "Synthetic UV-stable pigment batches for architectural paints",
+          "Import documentation and batch quality testing records"
+        ],
+        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&h=650&q=85",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.999Z",
+        "updatedAt": "2026-12-24T04:32:06.999Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60ca0",
+        "slug": "pharmaceutical-cleanroom-coatings",
+        "title": "Pharmaceutical Formulation Cleanroom Finishes",
+        "category": "Healthcare & Pharma",
+        "division": "Construction Chemicals",
+        "location": "Dhaka Export Processing Zone (DEPZ)",
+        "year": "2024–2025",
+        "summary": "Specialized antimicrobial, jointless self-leveling polyurethane and epoxy flooring materials for cGMP facilities.",
+        "description": "Import coordination of certified cleanroom floor coatings meeting stringent international pharmaceutical regulatory compliance (ISO 14644), resisting frequent aggressive steam and chemical washdown sanitation routines.",
+        "scope": [
+          "Seamless self-leveling polyurethane resin screeds",
+          "Chemical-resistant coving and wall-joint sealants",
+          "Air shipment expediting for critical construction schedule"
+        ],
+        "image": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=900&h=650&q=85",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.999Z",
+        "updatedAt": "2026-12-24T04:32:06.999Z"
+      },
+      {
+        "_id": "6b2ca046bf9c9d211ae60ca1",
+        "slug": "port-crane-mechanical-assemblies",
+        "title": "Maritime Port Crane Driveline Refurbishment",
+        "category": "Logistics & Ports",
+        "division": "Automobile Engineering",
+        "location": "Chittagong Port Area",
+        "year": "2024",
+        "summary": "Precision induction motors, fail-safe electromagnetic brake couplings, and heavy hoist gear assemblies.",
+        "description": "Supplied industrial-grade electric motors and matched bearing sets for container handling crane gantry drive refurbishments, ensuring heavy-cycle operational reliability in salt-laden coastal conditions.",
+        "scope": [
+          "IP55 / Class F high-torque industrial electric motors",
+          "Matched spherical roller and cylindrical thrust bearing sets",
+          "Emergency marine transport logistics coordination"
+        ],
+        "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&h=650&q=85",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:06.999Z",
+        "updatedAt": "2026-12-24T04:32:06.999Z"
+      }
+    ],
+    "services": [
+      {
+        "_id": "6b2ca047bf9c9d211ae60ca3",
+        "slug": "international-product-sourcing",
+        "name": "International Product Sourcing",
+        "eyebrow": "SERVICE 01",
+        "summary": "Connecting industrial clients directly to verified global chemical and mechanical equipment manufacturers.",
+        "description": "F&M Associates bridges local industrial demand in Bangladesh with leading international manufacturers across Asia, Europe, and global industrial hubs. We identify, evaluate, and vet chemical synthesizers and precision engineering component suppliers to ensure raw materials adhere to international standards (ASTM, EN, ISO).",
+        "capabilities": [
+          "Manufacturer credential vetting and audit verification",
+          "Chemical formulation & grade matching",
+          "Custom specification sourcing for infrastructure projects",
+          "Factory-direct pricing negotiations and bulk procurement contracts"
+        ],
+        "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 0,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.088Z",
+        "updatedAt": "2026-12-24T04:32:07.088Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ca4",
+        "slug": "import-coordination",
+        "name": "Import & Regulatory Coordination",
+        "eyebrow": "SERVICE 02",
+        "summary": "End-to-end management of import licensing, customs clearance, chemical declarations, and port logistics.",
+        "description": "Navigating international maritime and air freight corridors, custom tariffs, and import regulations requires specialized expertise. Our logistics division handles Letters of Credit (L/C), customs documentation, Dangerous Goods (DG) chemical transit declarations, and accelerated clearance through Chittagong and Mongla sea ports and Dhaka air cargo terminal.",
+        "capabilities": [
+          "Customs documentation & harmonized code classification",
+          "Dangerous Goods (DG) maritime transport compliance",
+          "Port clearance management and bonded warehouse coordination",
+          "Full shipment tracking from factory dispatch to port arrival"
+        ],
+        "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 1,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.088Z",
+        "updatedAt": "2026-12-24T04:32:07.088Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ca5",
+        "slug": "product-supply-distribution",
+        "name": "Product Supply & Distribution",
+        "eyebrow": "SERVICE 03",
+        "summary": "Reliable, scheduled delivery of industrial chemicals and mechanical assemblies to factory sites across Bangladesh.",
+        "description": "With structured warehousing in Dhaka and regional distribution links, F&M Associates maintains dependable inventory buffer stocks of critical construction chemicals, industrial pigments, and power transmission parts. We ensure timely, climate-controlled, and secure delivery directly to client manufacturing units and construction sites.",
+        "capabilities": [
+          "Central warehouse storage in strategic industrial zones",
+          "Safe handling and storage of moisture-sensitive chemical goods",
+          "Scheduled bulk and palletized dispatch fleets",
+          "Emergency consignment replenishment support"
+        ],
+        "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 2,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.088Z",
+        "updatedAt": "2026-12-24T04:32:07.088Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ca6",
+        "slug": "b2b-supply-contracts",
+        "name": "B2B Supply & Framework Contracts",
+        "eyebrow": "SERVICE 04",
+        "summary": "Tailored long-term procurement frameworks providing predictable pricing and guaranteed supply continuity.",
+        "description": "For major construction conglomerates, paint manufacturers, and industrial factories, continuity of supply is paramount. We formulate tailored quarterly and annual B2B supply agreements with locked pricing, staged consignment releases, and dedicated account management.",
+        "capabilities": [
+          "Volume-based index pricing and cost predictability",
+          "Staged consignment scheduling aligned with production runs",
+          "Flexible commercial terms for long-term partners",
+          "Single-point account liaison and technical support"
+        ],
+        "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 3,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.088Z",
+        "updatedAt": "2026-12-24T04:32:07.088Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ca7",
+        "slug": "supplier-coordination",
+        "name": "Supplier Coordination & Auditing",
+        "eyebrow": "SERVICE 05",
+        "summary": "Direct coordination with foreign manufacturers for batch certifications, technical data sheets, and custom blends.",
+        "description": "We serve as the vital communicative bridge between local engineering teams and overseas R&D departments. When a project demands customized admixture formulation, specific pigment hue matching, or unique gearbox gear ratios, our team facilitates direct technical dialogues, batch test reporting, and manufacturer Certificates of Analysis (COA).",
+        "capabilities": [
+          "Manufacturer Certificate of Analysis (COA) verification",
+          "Facilitating custom formulation and sample testing",
+          "Warranty handling and factory technical consultation",
+          "Continuous supplier performance benchmarking"
+        ],
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 4,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.088Z",
+        "updatedAt": "2026-12-24T04:32:07.088Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ca8",
+        "slug": "customer-requirements-assessment",
+        "name": "Customer Requirements Assessment",
+        "eyebrow": "SERVICE 06",
+        "summary": "Detailed review of project specifications, architectural demands, and engineering tolerances to recommend ideal solutions.",
+        "description": "Before placing an order or finalizing an import order, our product specialists review structural drawings, chemical exposure criteria, mechanical load charts, and operational environments to recommend the exact product grade and volume required, preventing costly over-specification or performance deficiencies.",
+        "capabilities": [
+          "Job site condition & environmental exposure analysis",
+          "Substrate compatibility assessment for coatings & grouts",
+          "Mechanical torque and power transmission load calculation review",
+          "Comparative material cost-efficiency evaluations"
+        ],
+        "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&h=600&q=80",
+        "order": 5,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.089Z",
+        "updatedAt": "2026-12-24T04:32:07.089Z"
+      }
+    ],
+    "newsevents": [
+      {
+        "_id": "6b2ca047bf9c9d211ae60caa",
+        "slug": "technical-team-project-support",
+        "date": "18 Feb 2025",
+        "dateTime": "2025-02-18",
+        "type": "Company update",
+        "title": "Technical team expands project support across Bangladesh",
+        "summary": "Our engineering team is extending site visits and application guidance for contractors working on demanding concrete, waterproofing and flooring projects.",
+        "description": "F&M Associates is expanding the reach of its technical services team so more project teams can get practical support where work is happening. Our engineers and laboratory specialists are now scheduling more site visits across Bangladesh, helping contractors review substrate conditions, test application methods and select systems that fit the project timeline.",
+        "image": "team-site-visit",
+        "gallery": [
+          {
+            "image": "team-site-visit",
+            "caption": "Technical team reviewing an active project site",
+            "_id": "6b2ca047bf9c9d211ae60cab"
+          },
+          {
+            "image": "site-measurement",
+            "caption": "On-site measurements before product specification",
+            "_id": "6b2ca047bf9c9d211ae60cac"
+          },
+          {
+            "image": "technical-consultation",
+            "caption": "Application guidance with the project team",
+            "_id": "6b2ca047bf9c9d211ae60cad"
+          },
+          {
+            "image": "lab-sample-review",
+            "caption": "Laboratory review supporting the site recommendation",
+            "_id": "6b2ca047bf9c9d211ae60cae"
+          }
+        ],
+        "published": true,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.172Z",
+        "updatedAt": "2026-12-24T04:32:07.172Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60caf",
+        "slug": "bangladesh-build-expo",
+        "date": "06 Jan 2025",
+        "dateTime": "2025-01-06",
+        "type": "Industry event",
+        "title": "F&M Associates joins the Bangladesh Build Expo",
+        "summary": "Meet our product specialists and laboratory team at this year's construction and infrastructure showcase in Dhaka.",
+        "description": "The Bangladesh Build Expo brings together the people shaping the country's construction and infrastructure sector. F&M Associates will be there to share practical advice on construction chemicals, flooring systems, waterproofing and equipment support, with product specialists available for project conversations throughout the event.",
+        "image": "expo-event",
+        "gallery": [
+          {
+            "image": "expo-event",
+            "caption": "F&M Associates at the Bangladesh Build Expo",
+            "_id": "6b2ca047bf9c9d211ae60cb0"
+          },
+          {
+            "image": "expo-booth",
+            "caption": "Product information and technical resources at the booth",
+            "_id": "6b2ca047bf9c9d211ae60cb1"
+          },
+          {
+            "image": "expo-team",
+            "caption": "Our team meeting visitors and project partners",
+            "_id": "6b2ca047bf9c9d211ae60cb2"
+          },
+          {
+            "image": "product-display",
+            "caption": "Construction solutions on display",
+            "_id": "6b2ca047bf9c9d211ae60cb3"
+          }
+        ],
+        "published": true,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.173Z",
+        "updatedAt": "2026-12-24T04:32:07.173Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cb4",
+        "slug": "waterproofing-system-guide",
+        "date": "21 Nov 2024",
+        "dateTime": "2024-11-21",
+        "type": "Technical insight",
+        "title": "Choosing the right waterproofing system for a project",
+        "summary": "A practical guide to matching substrate conditions, exposure and construction timelines with the right waterproofing approach.",
+        "description": "A waterproofing system performs best when it is selected around the conditions of the project, not simply the name of the product. Our technical team looks at the substrate, water pressure, exposure, detailing and installation schedule before recommending a system. That process helps reduce rework and gives the application team a clearer path from preparation to final inspection.",
+        "image": "waterproofing-application",
+        "gallery": [
+          {
+            "image": "waterproofing-application",
+            "caption": "Waterproofing application on a prepared surface",
+            "_id": "6b2ca047bf9c9d211ae60cb5"
+          },
+          {
+            "image": "surface-preparation",
+            "caption": "Preparing the substrate before application",
+            "_id": "6b2ca047bf9c9d211ae60cb6"
+          },
+          {
+            "image": "waterproofing-detail",
+            "caption": "Careful treatment of a construction joint",
+            "_id": "6b2ca047bf9c9d211ae60cb7"
+          },
+          {
+            "image": "application-inspection",
+            "caption": "Inspection during the application process",
+            "_id": "6b2ca047bf9c9d211ae60cb8"
+          }
+        ],
+        "published": true,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.173Z",
+        "updatedAt": "2026-12-24T04:32:07.173Z"
+      }
+    ],
+    "teammembers": [
+      {
+        "_id": "6b2ca047bf9c9d211ae60cba",
+        "name": "S. A. Mamun",
+        "role": "Chief Executive Officer & Founder",
+        "division": "Executive Leadership",
+        "bio": "Over two decades of strategic experience in international trading, industrial chemical import, and commercial business governance in Bangladesh.",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&h=750&q=85",
+        "order": 0,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.258Z",
+        "updatedAt": "2026-12-24T04:32:07.258Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cbb",
+        "name": "Mahin Rahman",
+        "role": "Director of International Sourcing",
+        "division": "Supply Chain & Procurement",
+        "bio": "Specializes in global supplier coordination, manufacturer verification, and seamless logistics across Asian and European trade corridors.",
+        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&h=750&q=85",
+        "order": 1,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.258Z",
+        "updatedAt": "2026-12-24T04:32:07.258Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cbc",
+        "name": "Nusrat Jahan",
+        "role": "Head of Technical Specifications",
+        "division": "Construction Chemicals",
+        "bio": "Ensures imported construction admixtures, grouts, and waterproofing systems meet rigorous project standards and contractor needs.",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&h=750&q=85",
+        "order": 2,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.258Z",
+        "updatedAt": "2026-12-24T04:32:07.258Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cbd",
+        "name": "Tanvir Ahmed",
+        "role": "Head of Pigments & Industrial Coatings",
+        "division": "Chemicals & Pigments",
+        "bio": "Leads technical sales, pigment matching consultations, and supplier partnerships for paint, plastic, and coating manufacturers.",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&h=750&q=85",
+        "order": 3,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.258Z",
+        "updatedAt": "2026-12-24T04:32:07.258Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cbe",
+        "name": "Sadia Islam",
+        "role": "Head of Automobile Engineering Division",
+        "division": "Engineering & Power Transmission",
+        "bio": "Coordinates industrial gearboxes, electric motor drives, and precision bearing procurement for manufacturing plants and transport sectors.",
+        "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&h=750&q=85",
+        "order": 4,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.258Z",
+        "updatedAt": "2026-12-24T04:32:07.258Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cbf",
+        "name": "Imran Kabir",
+        "role": "Commercial & Compliance Lead",
+        "division": "Corporate Operations",
+        "bio": "Manages regulatory affairs, trade licensing, customs compliance, and long-term B2B contract agreements.",
+        "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&h=750&q=85",
+        "order": 5,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.258Z",
+        "updatedAt": "2026-12-24T04:32:07.258Z"
+      }
+    ],
+    "partners": [
+      {
+        "_id": "6b2ca047bf9c9d211ae60cc1",
+        "name": "BSRM Steels",
+        "category": "Steel & Infrastructure",
+        "logo": "/assets/clients/bsrm.png",
+        "alt": "BSRM Logo",
+        "description": "Bangladesh's leading steel manufacturing consortium and premier infrastructure developer.",
+        "order": 0,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.353Z",
+        "updatedAt": "2026-12-24T04:32:07.353Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cc2",
+        "name": "Concord Group",
+        "category": "Construction & Real Estate",
+        "logo": "/assets/clients/concord.jpg",
+        "alt": "Concord Group Logo",
+        "description": "Pioneer in modern construction, real estate developments, and engineering excellence in Bangladesh.",
+        "order": 1,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.353Z",
+        "updatedAt": "2026-12-24T04:32:07.353Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cc3",
+        "name": "Mahbub Group",
+        "category": "Industrial & Manufacturing",
+        "logo": "/assets/clients/mahbub-group.jpg",
+        "alt": "Mahbub Group Logo",
+        "description": "Established diversified business conglomerate operating manufacturing and engineering enterprises.",
+        "order": 2,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.354Z",
+        "updatedAt": "2026-12-24T04:32:07.354Z"
+      }
+    ],
+    "sisterconcerns": [
+      {
+        "_id": "6b2ca047bf9c9d211ae60cc5",
+        "name": "BSRM",
+        "shortName": "BSRM",
+        "logoUrl": "/assets/clients/bsrm.png",
+        "accent": "orange",
+        "sector": "Steel & Infrastructure Solutions",
+        "description": "Premier steel manufacturing conglomerate operating advanced metallurgical plants across Bangladesh.",
+        "order": 0,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.439Z",
+        "updatedAt": "2026-12-24T04:32:07.439Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cc6",
+        "name": "Concord",
+        "shortName": "CONCORD",
+        "logoUrl": "/assets/clients/concord.jpg",
+        "accent": "blue",
+        "sector": "Construction & Real Estate Engineering",
+        "description": "Pioneering engineering and development conglomerate delivering benchmark architectural landmarks.",
+        "order": 1,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.439Z",
+        "updatedAt": "2026-12-24T04:32:07.439Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cc7",
+        "name": "Mahbub Group",
+        "shortName": "MAHBUB",
+        "logoUrl": "/assets/clients/mahbub-group.jpg",
+        "accent": "red",
+        "sector": "Industrial Trading & Conglomerate Operations",
+        "description": "Diversified industrial enterprise managing strategic manufacturing and B2B trade partnerships.",
+        "order": 2,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.439Z",
+        "updatedAt": "2026-12-24T04:32:07.439Z"
+      }
+    ],
+    "galleryitems": [
+      {
+        "_id": "6b2ca047bf9c9d211ae60cc9",
+        "title": "Construction Chemicals in Industrial Action",
+        "category": "Construction Chemicals",
+        "image": "/assets/hero/hero-construction-chemicals.png",
+        "order": 0,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cca",
+        "title": "Vibrant Pigments & Coatings Formulation",
+        "category": "Pigments & Coatings",
+        "image": "/assets/hero/hero-pigments-coatings.png",
+        "order": 1,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ccb",
+        "title": "Automobile & Mechanical Engineering Parts",
+        "category": "Automobile Engineering",
+        "image": "/assets/hero/hero-automobile-engineering.png",
+        "order": 2,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ccc",
+        "title": "Major Infrastructure Concreting & Chemical Curing",
+        "category": "Projects",
+        "image": "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=900&h=650&q=85",
+        "order": 3,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ccd",
+        "title": "Industrial Flooring & High-Strength Epoxies",
+        "category": "Construction Chemicals",
+        "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&h=650&q=85",
+        "order": 4,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cce",
+        "title": "Precision Gearbox and Drive Assembly Inspection",
+        "category": "Automobile Engineering",
+        "image": "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=900&h=650&q=85",
+        "order": 5,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60ccf",
+        "title": "Central Warehouse Chemical Logistics Facility",
+        "category": "Logistics",
+        "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&h=650&q=85",
+        "order": 6,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cd0",
+        "title": "Industrial Protective Coating Application",
+        "category": "Pigments & Coatings",
+        "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&h=650&q=85",
+        "order": 7,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      },
+      {
+        "_id": "6b2ca047bf9c9d211ae60cd1",
+        "title": "Commercial Foundation Waterproofing System",
+        "category": "Projects",
+        "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&h=650&q=85",
+        "order": 8,
+        "__v": 0,
+        "createdAt": "2026-12-24T04:32:07.523Z",
+        "updatedAt": "2026-12-24T04:32:07.523Z"
+      }
+    ],
+    "inquiries": [
+      {
+        "_id": "6b2c9d8c3e155a4f00fb6f19",
+        "name": "Engr. Tariqul Islam",
+        "email": "tariqul@concord-bd.com",
+        "phone": "+880 1711-000111",
+        "company": "Concord Engineering",
+        "division": "Construction Chemicals",
+        "subject": "Bulk Quote: Polycarboxylate Superplasticizer",
+        "message": "We need 15 metric tons of Type F superplasticizer for our upcoming Dhaka commercial foundation pour.",
+        "status": "new",
+        "adminNotes": "",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:20:28.761Z",
+        "updatedAt": "2026-12-24T04:20:28.761Z"
+      },
+      {
+        "_id": "6b2c9d8c3e155a4f00fb6f1a",
+        "name": "Kamrul Hasan",
+        "email": "kamrul@bsrm-supply.com",
+        "phone": "+880 1819-222333",
+        "company": "BSRM Steels",
+        "division": "Automobile Engineering",
+        "subject": "Heavy Helical Gearbox Specification",
+        "message": "Please share lead time and technical datasheet for high-torque helical speed reducers.",
+        "status": "read",
+        "adminNotes": "",
+        "__v": 0,
+        "createdAt": "2026-12-24T04:20:28.761Z",
+        "updatedAt": "2026-12-24T04:20:28.761Z"
+      }
+    ]
+  }
+}

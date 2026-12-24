@@ -1,0 +1,116 @@
+[
+  {
+    "_id": "6b2ca047bf9c9d211ae60ca3",
+    "slug": "international-product-sourcing",
+    "name": "International Product Sourcing",
+    "eyebrow": "SERVICE 01",
+    "summary": "Connecting industrial clients directly to verified global chemical and mechanical equipment manufacturers.",
+    "description": "F&M Associates bridges local industrial demand in Bangladesh with leading international manufacturers across Asia, Europe, and global industrial hubs. We identify, evaluate, and vet chemical synthesizers and precision engineering component suppliers to ensure raw materials adhere to international standards (ASTM, EN, ISO).",
+    "capabilities": [
+      "Manufacturer credential vetting and audit verification",
+      "Chemical formulation & grade matching",
+      "Custom specification sourcing for infrastructure projects",
+      "Factory-direct pricing negotiations and bulk procurement contracts"
+    ],
+    "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&h=600&q=80",
+    "order": 0,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.088Z",
+    "updatedAt": "2026-12-24T04:32:07.088Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ca4",
+    "slug": "import-coordination",
+    "name": "Import & Regulatory Coordination",
+    "eyebrow": "SERVICE 02",
+    "summary": "End-to-end management of import licensing, customs clearance, chemical declarations, and port logistics.",
+    "description": "Navigating international maritime and air freight corridors, custom tariffs, and import regulations requires specialized expertise. Our logistics division handles Letters of Credit (L/C), customs documentation, Dangerous Goods (DG) chemical transit declarations, and accelerated clearance through Chittagong and Mongla sea ports and Dhaka air cargo terminal.",
+    "capabilities": [
+      "Customs documentation & harmonized code classification",
+      "Dangerous Goods (DG) maritime transport compliance",
+      "Port clearance management and bonded warehouse coordination",
+      "Full shipment tracking from factory dispatch to port arrival"
+    ],
+    "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?auto=format&fit=crop&w=800&h=600&q=80",
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.088Z",
+    "updatedAt": "2026-12-24T04:32:07.088Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ca5",
+    "slug": "product-supply-distribution",
+    "name": "Product Supply & Distribution",
+    "eyebrow": "SERVICE 03",
+    "summary": "Reliable, scheduled delivery of industrial chemicals and mechanical assemblies to factory sites across Bangladesh.",
+    "description": "With structured warehousing in Dhaka and regional distribution links, F&M Associates maintains dependable inventory buffer stocks of critical construction chemicals, industrial pigments, and power transmission parts. We ensure timely, climate-controlled, and secure delivery directly to client manufacturing units and construction sites.",
+    "capabilities": [
+      "Central warehouse storage in strategic industrial zones",
+      "Safe handling and storage of moisture-sensitive chemical goods",
+      "Scheduled bulk and palletized dispatch fleets",
+      "Emergency consignment replenishment support"
+    ],
+    "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&h=600&q=80",
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.088Z",
+    "updatedAt": "2026-12-24T04:32:07.088Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ca6",
+    "slug": "b2b-supply-contracts",
+    "name": "B2B Supply & Framework Contracts",
+    "eyebrow": "SERVICE 04",
+    "summary": "Tailored long-term procurement frameworks providing predictable pricing and guaranteed supply continuity.",
+    "description": "For major construction conglomerates, paint manufacturers, and industrial factories, continuity of supply is paramount. We formulate tailored quarterly and annual B2B supply agreements with locked pricing, staged consignment releases, and dedicated account management.",
+    "capabilities": [
+      "Volume-based index pricing and cost predictability",
+      "Staged consignment scheduling aligned with production runs",
+      "Flexible commercial terms for long-term partners",
+      "Single-point account liaison and technical support"
+    ],
+    "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&h=600&q=80",
+    "order": 3,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.088Z",
+    "updatedAt": "2026-12-24T04:32:07.088Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ca7",
+    "slug": "supplier-coordination",
+    "name": "Supplier Coordination & Auditing",
+    "eyebrow": "SERVICE 05",
+    "summary": "Direct coordination with foreign manufacturers for batch certifications, technical data sheets, and custom blends.",
+    "description": "We serve as the vital communicative bridge between local engineering teams and overseas R&D departments. When a project demands customized admixture formulation, specific pigment hue matching, or unique gearbox gear ratios, our team facilitates direct technical dialogues, batch test reporting, and manufacturer Certificates of Analysis (COA).",
+    "capabilities": [
+      "Manufacturer Certificate of Analysis (COA) verification",
+      "Facilitating custom formulation and sample testing",
+      "Warranty handling and factory technical consultation",
+      "Continuous supplier performance benchmarking"
+    ],
+    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&h=600&q=80",
+    "order": 4,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.088Z",
+    "updatedAt": "2026-12-24T04:32:07.088Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ca8",
+    "slug": "customer-requirements-assessment",
+    "name": "Customer Requirements Assessment",
+    "eyebrow": "SERVICE 06",
+    "summary": "Detailed review of project specifications, architectural demands, and engineering tolerances to recommend ideal solutions.",
+    "description": "Before placing an order or finalizing an import order, our product specialists review structural drawings, chemical exposure criteria, mechanical load charts, and operational environments to recommend the exact product grade and volume required, preventing costly over-specification or performance deficiencies.",
+    "capabilities": [
+      "Job site condition & environmental exposure analysis",
+      "Substrate compatibility assessment for coatings & grouts",
+      "Mechanical torque and power transmission load calculation review",
+      "Comparative material cost-efficiency evaluations"
+    ],
+    "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&h=600&q=80",
+    "order": 5,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.089Z",
+    "updatedAt": "2026-12-24T04:32:07.089Z"
+  }
+]

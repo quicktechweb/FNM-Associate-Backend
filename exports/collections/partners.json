@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "6b2ca047bf9c9d211ae60cc1",
+    "name": "BSRM Steels",
+    "category": "Steel & Infrastructure",
+    "logo": "/assets/clients/bsrm.png",
+    "alt": "BSRM Logo",
+    "description": "Bangladesh's leading steel manufacturing consortium and premier infrastructure developer.",
+    "order": 0,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.353Z",
+    "updatedAt": "2026-12-24T04:32:07.353Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cc2",
+    "name": "Concord Group",
+    "category": "Construction & Real Estate",
+    "logo": "/assets/clients/concord.jpg",
+    "alt": "Concord Group Logo",
+    "description": "Pioneer in modern construction, real estate developments, and engineering excellence in Bangladesh.",
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.353Z",
+    "updatedAt": "2026-12-24T04:32:07.353Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cc3",
+    "name": "Mahbub Group",
+    "category": "Industrial & Manufacturing",
+    "logo": "/assets/clients/mahbub-group.jpg",
+    "alt": "Mahbub Group Logo",
+    "description": "Established diversified business conglomerate operating manufacturing and engineering enterprises.",
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.354Z",
+    "updatedAt": "2026-12-24T04:32:07.354Z"
+  }
+]

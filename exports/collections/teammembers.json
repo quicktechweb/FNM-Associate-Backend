@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "6b2ca047bf9c9d211ae60cba",
+    "name": "S. A. Mamun",
+    "role": "Chief Executive Officer & Founder",
+    "division": "Executive Leadership",
+    "bio": "Over two decades of strategic experience in international trading, industrial chemical import, and commercial business governance in Bangladesh.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&h=750&q=85",
+    "order": 0,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.258Z",
+    "updatedAt": "2026-12-24T04:32:07.258Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cbb",
+    "name": "Mahin Rahman",
+    "role": "Director of International Sourcing",
+    "division": "Supply Chain & Procurement",
+    "bio": "Specializes in global supplier coordination, manufacturer verification, and seamless logistics across Asian and European trade corridors.",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&h=750&q=85",
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.258Z",
+    "updatedAt": "2026-12-24T04:32:07.258Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cbc",
+    "name": "Nusrat Jahan",
+    "role": "Head of Technical Specifications",
+    "division": "Construction Chemicals",
+    "bio": "Ensures imported construction admixtures, grouts, and waterproofing systems meet rigorous project standards and contractor needs.",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&h=750&q=85",
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.258Z",
+    "updatedAt": "2026-12-24T04:32:07.258Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cbd",
+    "name": "Tanvir Ahmed",
+    "role": "Head of Pigments & Industrial Coatings",
+    "division": "Chemicals & Pigments",
+    "bio": "Leads technical sales, pigment matching consultations, and supplier partnerships for paint, plastic, and coating manufacturers.",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&h=750&q=85",
+    "order": 3,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.258Z",
+    "updatedAt": "2026-12-24T04:32:07.258Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cbe",
+    "name": "Sadia Islam",
+    "role": "Head of Automobile Engineering Division",
+    "division": "Engineering & Power Transmission",
+    "bio": "Coordinates industrial gearboxes, electric motor drives, and precision bearing procurement for manufacturing plants and transport sectors.",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&h=750&q=85",
+    "order": 4,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.258Z",
+    "updatedAt": "2026-12-24T04:32:07.258Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cbf",
+    "name": "Imran Kabir",
+    "role": "Commercial & Compliance Lead",
+    "division": "Corporate Operations",
+    "bio": "Manages regulatory affairs, trade licensing, customs compliance, and long-term B2B contract agreements.",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&h=750&q=85",
+    "order": 5,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.258Z",
+    "updatedAt": "2026-12-24T04:32:07.258Z"
+  }
+]

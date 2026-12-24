@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "6b2c9d8c3e155a4f00fb6f19",
+    "name": "Engr. Tariqul Islam",
+    "email": "tariqul@concord-bd.com",
+    "phone": "+880 1711-000111",
+    "company": "Concord Engineering",
+    "division": "Construction Chemicals",
+    "subject": "Bulk Quote: Polycarboxylate Superplasticizer",
+    "message": "We need 15 metric tons of Type F superplasticizer for our upcoming Dhaka commercial foundation pour.",
+    "status": "new",
+    "adminNotes": "",
+    "__v": 0,
+    "createdAt": "2026-12-24T04:20:28.761Z",
+    "updatedAt": "2026-12-24T04:20:28.761Z"
+  },
+  {
+    "_id": "6b2c9d8c3e155a4f00fb6f1a",
+    "name": "Kamrul Hasan",
+    "email": "kamrul@bsrm-supply.com",
+    "phone": "+880 1819-222333",
+    "company": "BSRM Steels",
+    "division": "Automobile Engineering",
+    "subject": "Heavy Helical Gearbox Specification",
+    "message": "Please share lead time and technical datasheet for high-torque helical speed reducers.",
+    "status": "read",
+    "adminNotes": "",
+    "__v": 0,
+    "createdAt": "2026-12-24T04:20:28.761Z",
+    "updatedAt": "2026-12-24T04:20:28.761Z"
+  }
+]

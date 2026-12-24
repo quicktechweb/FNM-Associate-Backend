@@ -1,0 +1,248 @@
+[
+  {
+    "_id": "6b2c9d8a0cd25eacd0697903",
+    "key": "main",
+    "__v": 0,
+    "achievements": [
+      {
+        "year": "2013",
+        "title": "Establishment in Dhaka",
+        "detail": "F&M Associates was founded in Dhaka, beginning import operations in specialized industrial and construction chemicals.",
+        "_id": "6b2ca045bf9c9d211ae60c37"
+      },
+      {
+        "year": "2016",
+        "title": "Warehouse Expansion",
+        "detail": "Established strategic central warehousing for moisture-sensitive chemicals and bulk raw materials in Dhaka.",
+        "_id": "6b2ca045bf9c9d211ae60c38"
+      },
+      {
+        "year": "2019",
+        "title": "Division Expansion",
+        "detail": "Formalized three distinct trading divisions: Construction Chemicals, Pigments & Coatings, and Automobile Engineering.",
+        "_id": "6b2ca045bf9c9d211ae60c39"
+      },
+      {
+        "year": "2021",
+        "title": "Major Infrastructure Supply",
+        "detail": "Secured supply frameworks for key metro transit stations, industrial parks, and high-rise commercial structures.",
+        "_id": "6b2ca045bf9c9d211ae60c3a"
+      },
+      {
+        "year": "2023",
+        "title": "Direct Manufacturer Partnerships",
+        "detail": "Expanded direct trading agreements with verified chemical synthesizers and precision gearbox manufacturers in Asia and Europe.",
+        "_id": "6b2ca045bf9c9d211ae60c3b"
+      },
+      {
+        "year": "2026",
+        "title": "Nationwide B2B Network",
+        "detail": "Continuing to supply leading construction conglomerates, paint manufacturers, and industrial rolling mills across Bangladesh.",
+        "_id": "6b2ca045bf9c9d211ae60c3c"
+      }
+    ],
+    "commitments": [
+      {
+        "number": "01",
+        "title": "Reliable International Sourcing",
+        "description": "Vetted international manufacturers ensuring consistent chemical purity, engineering precision, and global regulatory compliance.",
+        "_id": "6b2ca045bf9c9d211ae60c2d"
+      },
+      {
+        "number": "02",
+        "title": "Industry-Focused Product Portfolio",
+        "description": "Curated range specifically aligned with Bangladesh's growing construction, paint & coatings, and mechanical industrial demands.",
+        "_id": "6b2ca045bf9c9d211ae60c2e"
+      },
+      {
+        "number": "03",
+        "title": "Customer-Oriented Approach",
+        "description": "Dedicated B2B account management, swift specification assistance, and transparent supply timeline tracking for every commercial client.",
+        "_id": "6b2ca045bf9c9d211ae60c2f"
+      },
+      {
+        "number": "04",
+        "title": "Professional Business Relationships",
+        "description": "Decade-long partnerships with local enterprise contractors, industrial plants, and premier development consortiums.",
+        "_id": "6b2ca045bf9c9d211ae60c30"
+      },
+      {
+        "number": "05",
+        "title": "Commitment to Quality",
+        "description": "Stringent batch verification, authentic documentation, manufacturer certificates of analysis, and uncompromised supply integrity.",
+        "_id": "6b2ca045bf9c9d211ae60c31"
+      }
+    ],
+    "companyInfo": {
+      "name": "F&M ASSOCIATES",
+      "shortName": "F&M",
+      "tagline": "Building Connections. Delivering Quality. Supporting Industries.",
+      "businessCategory": "Importer & Supplier of Industrial, Construction and Engineering Solutions",
+      "aboutShort": "F&M Associates is a premier importer and supplier of specialized industrial, construction chemicals, pigments & coatings, and automobile engineering solutions in Bangladesh.",
+      "aboutFull": "F&M Associates is an established Bangladesh-based import and supply firm connecting local industries with international manufacturers of industrial solutions. Operating across three core divisions—Construction Chemicals, Pigments & Coatings, and Automobile Engineering—we deliver world-class materials, seamless import coordination, and reliable B2B supply partnerships.",
+      "establishedYear": 2013,
+      "address": "Paramount Concord Tower, 9, Shahid Nazrul Islam Sarak, Hatkhola, Tikatoli, Dhaka, Bangladesh.",
+      "room": "(GF) Room No-GH, Dhaka-1203",
+      "phones": [
+        "+88 01733448996",
+        "+8802226639944"
+      ],
+      "email": "associatesfm3@gmail.com",
+      "businessHours": "Sunday – Thursday, 9:00 AM – 6:00 PM",
+      "divisions": [
+        {
+          "id": "construction-chemicals",
+          "number": "01",
+          "title": "Construction Chemicals",
+          "slug": "construction-chemicals",
+          "eyebrow": "DIVISION 01",
+          "tagline": "Building Connections. Delivering Quality.",
+          "description": "Reliable construction chemical sourcing and supply solutions supporting modern construction and infrastructure requirements.",
+          "image": "/assets/hero/hero-construction-chemicals.png",
+          "categories": [
+            "Concrete Mortar & Admixture",
+            "Flooring & Hardener",
+            "Grouting & Sealing",
+            "Bonding & Adhesives",
+            "Waterproofing",
+            "Epoxy & PU Flooring"
+          ]
+        },
+        {
+          "id": "pigments-coatings",
+          "number": "02",
+          "title": "Pigments & Coatings",
+          "slug": "pigments-coatings",
+          "eyebrow": "DIVISION 02",
+          "tagline": "Color. Quality. Industrial Possibilities.",
+          "description": "Connecting industries with suitable pigment and coating-related products for diverse commercial and industrial applications.",
+          "image": "/assets/hero/hero-pigments-coatings.png",
+          "categories": [
+            "Organic & Inorganic Pigments",
+            "Industrial Coatings",
+            "Protective Surface Finishes",
+            "Color Masterbatches"
+          ]
+        },
+        {
+          "id": "automobile-engineering",
+          "number": "03",
+          "title": "Automobile Engineering",
+          "slug": "automobile-engineering",
+          "eyebrow": "DIVISION 03",
+          "tagline": "Engineering Solutions for Industry.",
+          "description": "Reliable sourcing and supply solutions for automobile engineering products and evolving business requirements.",
+          "image": "/assets/hero/hero-automobile-engineering.png",
+          "categories": [
+            "Power Transmission Components",
+            "Industrial Gearboxes",
+            "Electric Motors",
+            "Precision Bearings",
+            "Drive Assemblies"
+          ]
+        }
+      ]
+    },
+    "contactDetails": {
+      "address": "Paramount Concord Tower 9, Shahid Najrul Islam Sarak, Hatkhola, Tikatuli, (GF) Room No-GH, Dhaka-1203, Bangladesh.",
+      "phones": [
+        "+88 01733448996",
+        "+8802226639944"
+      ],
+      "email": "associatesfm3@gmail.com",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.8015355621783!2d90.41755947437429!3d23.718780339991294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b9355c796d0f%3A0xc0d81853116e05eb!2sParamount%20Concord!5e0!3m2!1sen!2sbd!4v1789307988301!5m2!1sen!2sbd"
+    },
+    "createdAt": "2026-12-24T04:20:27.147Z",
+    "processStages": [
+      {
+        "step": "01",
+        "title": "Understand Requirements",
+        "description": "In-depth review of industrial project specifications, chemical grades, mechanical tolerances, and delivery volumes.",
+        "_id": "6b2ca045bf9c9d211ae60c32"
+      },
+      {
+        "step": "02",
+        "title": "International Sourcing",
+        "description": "Direct engagement with accredited global chemical synthesisers and engineering equipment manufacturers.",
+        "_id": "6b2ca045bf9c9d211ae60c33"
+      },
+      {
+        "step": "03",
+        "title": "Import & Coordination",
+        "description": "Seamless customs documentation, regulatory compliance, quality control inspection, and port clearance.",
+        "_id": "6b2ca045bf9c9d211ae60c34"
+      },
+      {
+        "step": "04",
+        "title": "Local Supply",
+        "description": "Strategic warehousing, safe chemical handling, and on-time distribution to project sites and factories across Bangladesh.",
+        "_id": "6b2ca045bf9c9d211ae60c35"
+      },
+      {
+        "step": "05",
+        "title": "Long-Term Partnership",
+        "description": "Continuous inventory continuity, post-supply commercial support, and collaborative supply chain scaling.",
+        "_id": "6b2ca045bf9c9d211ae60c36"
+      }
+    ],
+    "updatedAt": "2026-12-24T04:44:44.088Z",
+    "heroSlides": [
+      {
+        "id": 1,
+        "image": "/assets/hero/hero-construction-chemicals.png",
+        "fallback": "/Asset/hero/Construction Chemicals at Work.png",
+        "number": "01",
+        "divisionTitle": "Construction Chemicals",
+        "divisionSubtitle": "Admixtures, Grouts & Waterproofing",
+        "eyebrow": "CONSTRUCTION CHEMICALS",
+        "headline": "Building Connections. Delivering Quality.",
+        "description": "Reliable construction chemical sourcing and supply solutions supporting modern infrastructure and commercial requirements across Bangladesh.",
+        "primaryCtaText": "Explore Construction Chemicals",
+        "primaryCtaLink": "/divisions/construction-chemicals",
+        "secondaryCtaText": "Contact Our Team",
+        "secondaryCtaLink": "/contact",
+        "stats": "120+ Infrastructure Projects",
+        "_id": "6b2ca045bf9c9d211ae60c3d"
+      },
+      {
+        "id": 2,
+        "image": "/assets/hero/hero-pigments-coatings.png",
+        "fallback": "/Asset/hero/Vibrant Paints and Pigments Studio Banner.png",
+        "number": "02",
+        "divisionTitle": "Pigments & Coatings",
+        "divisionSubtitle": "Industrial Oxides & Surface Finishes",
+        "eyebrow": "PIGMENTS & COATINGS",
+        "headline": "Color. Quality. Industrial Possibilities.",
+        "description": "Connecting manufacturing plants with certified synthetic iron oxides, masterbatches, and anticorrosive protective coating systems.",
+        "primaryCtaText": "Explore Pigments & Coatings",
+        "primaryCtaLink": "/divisions/pigments-coatings",
+        "secondaryCtaText": "Contact Our Team",
+        "secondaryCtaLink": "/contact",
+        "stats": "ASTM & ISO Certified",
+        "_id": "6b2ca045bf9c9d211ae60c3e"
+      },
+      {
+        "id": 3,
+        "image": "/assets/hero/hero-automobile-engineering.png",
+        "fallback": "/Asset/hero/Automotive Engineering in Blue and Steel.png",
+        "number": "03",
+        "divisionTitle": "Automobile Engineering",
+        "divisionSubtitle": "Gearboxes, Motors & Bearings",
+        "eyebrow": "AUTOMOBILE ENGINEERING",
+        "headline": "Engineering Solutions for Industry.",
+        "description": "Dependable sourcing and supply solutions for heavy-duty industrial helical gearboxes, premium efficiency motors, and precision roller bearings.",
+        "primaryCtaText": "Explore Engineering",
+        "primaryCtaLink": "/divisions/automobile-engineering",
+        "secondaryCtaText": "Contact Our Team",
+        "secondaryCtaLink": "/contact",
+        "stats": "High-Torque Drives",
+        "_id": "6b2ca045bf9c9d211ae60c3f"
+      }
+    ],
+    "branding": {
+      "frontendLogo": "/uploads/1798087473000-logo.png",
+      "adminLogo": "/uploads/1798087479096-logo.png",
+      "favicon": "/uploads/1798087482817-logo.png"
+    }
+  }
+]

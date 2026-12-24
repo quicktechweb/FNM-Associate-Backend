@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "6b2ca047bf9c9d211ae60cc9",
+    "title": "Construction Chemicals in Industrial Action",
+    "category": "Construction Chemicals",
+    "image": "/assets/hero/hero-construction-chemicals.png",
+    "order": 0,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cca",
+    "title": "Vibrant Pigments & Coatings Formulation",
+    "category": "Pigments & Coatings",
+    "image": "/assets/hero/hero-pigments-coatings.png",
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ccb",
+    "title": "Automobile & Mechanical Engineering Parts",
+    "category": "Automobile Engineering",
+    "image": "/assets/hero/hero-automobile-engineering.png",
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ccc",
+    "title": "Major Infrastructure Concreting & Chemical Curing",
+    "category": "Projects",
+    "image": "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=900&h=650&q=85",
+    "order": 3,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ccd",
+    "title": "Industrial Flooring & High-Strength Epoxies",
+    "category": "Construction Chemicals",
+    "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&h=650&q=85",
+    "order": 4,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cce",
+    "title": "Precision Gearbox and Drive Assembly Inspection",
+    "category": "Automobile Engineering",
+    "image": "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=900&h=650&q=85",
+    "order": 5,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60ccf",
+    "title": "Central Warehouse Chemical Logistics Facility",
+    "category": "Logistics",
+    "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&h=650&q=85",
+    "order": 6,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cd0",
+    "title": "Industrial Protective Coating Application",
+    "category": "Pigments & Coatings",
+    "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&h=650&q=85",
+    "order": 7,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  },
+  {
+    "_id": "6b2ca047bf9c9d211ae60cd1",
+    "title": "Commercial Foundation Waterproofing System",
+    "category": "Projects",
+    "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&h=650&q=85",
+    "order": 8,
+    "__v": 0,
+    "createdAt": "2026-12-24T04:32:07.523Z",
+    "updatedAt": "2026-12-24T04:32:07.523Z"
+  }
+]
